@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skip Reklama — пропуск рекламы блогера на YouTube</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="badge">Windows · Python 3.9+ · бесплатно</div>
+      <h1>Skip Reklama</h1>
+      <p class="lead">
+        Программа сама перематывает рекламные вставки, которые блогер
+        вклеил внутрь своего видео на YouTube. Работает через SponsorBlock
+        и субтитры.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="SkipReklama.exe" download>Скачать .exe</a>
+        <a class="btn btn-ghost" href="#how">Как это работает</a>
+      </div>
+      <p class="hint">Файл: <code>SkipReklama.exe</code> · ~10–15 МБ · без установки</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="how" class="section">
+      <h2>Как это работает</h2>
+      <ol class="steps">
+        <li><strong>Открывает отдельное окно браузера</strong> с YouTube (Chrome, Edge или Brave).</li>
+        <li><strong>Узнаёт, какое видео играет</strong>, и ищет в нём вставки: сначала в базе SponsorBlock, если там пусто — читает субтитры и ищет слова вроде «спонсор», «промокод».</li>
+        <li><strong>Когда видео доходит до вставки</strong>, перематывает на её конец.</li>
+      </ol>
+    </section>
+
+    <section class="section">
+      <h2>Что умеет</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>База SponsorBlock</h3>
+          <p>Зрители вручную отмечают рекламу — программа берёт готовые метки.</p>
+        </div>
+        <div class="card">
+          <h3>Поиск по субтитрам</h3>
+          <p>Если в базе пусто, программа читает субтитры и ищет рекламные фразы.</p>
+        </div>
+        <div class="card">
+          <h3>Кнопка «Вернуть»</h3>
+          <p>Если пропуск был ложным — возвращает на место в один клик.</p>
+        </div>
+        <div class="card">
+          <h3>Самореклама</h3>
+          <p>Опционально пропускает мерч и рекламу своего канала.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Требования</h2>
+      <ul class="req">
+        <li>Windows 10/11</li>
+        <li>Установленный Google Chrome, Microsoft Edge или Brave</li>
+        <li>Интернет (для запросов к SponsorBlock и субтитрам)</li>
+      </ul>
+    </section>
+
+    <section class="section cta">
+      <h2>Готово к запуску?</h2>
+      <a class="btn btn-primary" href="SkipReklama.exe" download>Скачать SkipReklama.exe</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Данные о вставках: <a href="https://sponsor.ajay.app" target="_blank" rel="noopener">SponsorBlock</a> (CC BY-NC-SA 4.0).</p>
+      <p>Программа не связана с YouTube / Google.</p>
+    </div>
+  </footer>
+</body>
+</html>
